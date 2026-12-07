@@ -1,0 +1,54 @@
+{
+  "name": "korean-domain-whois",
+  "version": "1.0.0",
+  "description": "도메인 WHOIS, 도메인↔IP 조회와 IP 변경 이력을 제공하는 Node.js 라이브러리 | Domain WHOIS, domain-to-IP and reverse IP lookup with IP history.",
+  "keywords": [
+    "korean",
+    "korea",
+    "whois",
+    "domain-lookup",
+    "nslookup",
+    "reverse-ip",
+    "ip-history",
+    "도메인조회",
+    "후이즈",
+    "도메인IP",
+    "역방향IP",
+    "도메인소유자",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/whois?utm_source=npm&utm_medium=lib&utm_campaign=korean-domain-whois",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-domain-whois.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-domain-whois/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
