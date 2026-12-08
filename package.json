@@ -1,6 +1,6 @@
 {
   "name": "korean-domain-whois",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "도메인 WHOIS, 도메인↔IP 조회와 IP 변경 이력을 제공하는 Node.js 라이브러리 | Domain WHOIS, domain-to-IP and reverse IP lookup with IP history.",
   "keywords": [
     "korean",
